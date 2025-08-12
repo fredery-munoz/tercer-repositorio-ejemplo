@@ -1,0 +1,13 @@
+.contenedor-padre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background-color: blueviolet;
+}
+
+.hijo {
+    padding: 20px;
+    background-color: aqua;
+    color: black;
+}
